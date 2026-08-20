@@ -3,7 +3,6 @@
     
 """
 #*this are the pixar cars diecasts i bought at walmart
-
 pixar_cars_purchased = 2
 Price_each = 7.99
 
